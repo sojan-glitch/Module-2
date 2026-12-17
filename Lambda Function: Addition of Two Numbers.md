@@ -19,7 +19,7 @@ print("Sum is:", f(a, b))
 ```
 
 ## Output
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/b026a2d9-e87c-4624-b404-747d452410c7" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b026a2d9-e87c-4624-b404-747d452410c7" />
 
 
 ## Result
